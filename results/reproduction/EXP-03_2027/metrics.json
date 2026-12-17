@@ -1,0 +1,15 @@
+{
+  "MSE": 0.07173076272010803,
+  "MAE": 0.2028980702161789,
+  "Parameters": 1297200,
+  "Trainable_Parameters": 1297200,
+  "Training_Time": 147.4451065000003,
+  "Epochs": 30,
+  "Average_Epoch_Time": 4.914836883333343,
+  "Best_Epoch": 13,
+  "Inference_Time": 0.39444900000216876,
+  "Peak_Working_Set_MiB": 583.07421875,
+  "Test_Windows": 2688,
+  "OT_mean": 17.1282616982271,
+  "OT_scale": 9.176491024944335
+}

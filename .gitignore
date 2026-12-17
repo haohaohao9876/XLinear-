@@ -1,0 +1,13 @@
+/.idea/
+/.python/
+/.venv/
+/datasets/
+/paper/
+/tmp/
+__pycache__/
+*.py[cod]
+*.pth
+*.npy
+*.log
+.env
+.env.*

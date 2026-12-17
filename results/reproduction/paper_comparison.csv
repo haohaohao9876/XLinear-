@@ -1,0 +1,5 @@
+Dataset,Prediction_Length,Seed,Paper_MSE,Paper_MAE,Source,Configuration_Differences,Reproduced_MSE,MSE_Difference,Reproduced_MAE,MAE_Difference
+ETTh1,96,2025,0.055,0.178,XLinear PDF p.5 Table 2,"MS OT 96 input, official script. CPU vs V100, workers 0 vs default 10, final test only. Paper rounded to 3 decimals.",0.05595530569553375,0.0009553056955337522,0.17964163422584534,0.0016416342258453454
+Weather,96,2025,0.001,0.026,XLinear PDF p.5 Table 2,"MS OT 96 input, official script. CPU vs V100, workers 0 vs default 10, final test only. Paper rounded to 3 decimals.",0.001313197542913258,0.00031319754291325805,0.026503847911953926,0.0005038479119539273
+ETTh1,192,2025,0.071,0.202,XLinear PDF p.5 Table 2,"MS OT 96 input, official script. CPU vs V100, workers 0 vs default 10, final test only. Paper rounded to 3 decimals.",0.07137451320886612,0.0003745132088661257,0.202443927526474,0.00044392752647398614
+Weather,192,2025,0.001,0.029,XLinear PDF p.5 Table 2,"MS OT 96 input, official script. CPU vs V100, workers 0 vs default 10, final test only. Paper rounded to 3 decimals.",0.0014675719430670142,0.0004675719430670142,0.028586285188794136,-0.0004137148112058654

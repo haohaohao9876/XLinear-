@@ -1,0 +1,20 @@
+{
+  "MSE": 0.0012967163929715753,
+  "MAE": 0.02622104249894619,
+  "Parameters": 1348893,
+  "Trainable_Parameters": 1348893,
+  "Training_Time": 278.7177120000001,
+  "Epochs": 6,
+  "Average_Epoch_Time": 46.45295200000002,
+  "Best_Epoch": 3,
+  "Inference_Time": 3.4777902999940125,
+  "Peak_Working_Set_MiB": 429.80859375,
+  "Test_Windows": 10432,
+  "OT_mean": 411.0543416379755,
+  "OT_scale": 383.95709796587886,
+  "Seed": 2026,
+  "Device": "cpu",
+  "Threads": 4,
+  "Interop": 1,
+  "Best_Validation": 0.003098732093349099
+}
